@@ -170,10 +170,10 @@ export default function Page() {
 
       <section className="section-muted">
         <div className="container">
-          <div className="section-heading"><div><div className="section-kicker">Legal Team And Karachi Offices</div><h2>Regional Court Marriage and Nikah Coordination.</h2><h3>Lawyers for Marriage and Family Documentation</h3></div><p>Karachi: Mohsin Ali Mirani, Zaheer Ahmed Qazi and Sobia Mohsin handle relevant marriage and family matters. Islamabad: Muhammad Usman Bhatti, Advocate High Court, with coordination managed by Haider Mohsin. Rawalpindi: Raja Zarb-e-Hasnain Bhatti, Advocate High Court. Lahore: Junaid Kahloon, Advocate High Court. Mohsin Ali Shah serves as Chairman, overseeing client coordination, case preparation, research support and network management.</p></div>
+          <div className="section-heading"><div><div className="section-kicker">Legal Team And Karachi Offices</div><h2>Regional Court Marriage and Nikah Coordination.</h2><h3>Lawyers for Marriage and Family Documentation</h3></div><p>Karachi: Mohsin Ali Shah, Consulting Lawyer; Chairman, Qanoon Group, handles relevant marriage and family matters. Islamabad: Muhammad Usman Bhatti, Advocate High Court, with coordination managed by Haider Mohsin. Rawalpindi: Raja Zarb-e-Hasnain Bhatti, Advocate High Court. Lahore: Junaid Kahloon, Advocate High Court. Mohsin Ali Shah serves as Chairman, overseeing client coordination, case preparation, research support and network management.</p></div>
           <div className="why-grid">
-            <div className="why-item"><span>01</span><div><h3>DHA Phase 7, Karachi</h3><p>76C, Mezzanine Floor, Main Jami Commercial, Phase 7, DHA, Karachi.</p></div></div>
-            <div className="why-item"><span>02</span><div><h3>Gulistan-e-Jauhar, Karachi</h3><p>T-219, 2nd Floor, Supreme Corner, Johar Chowrangi, Block 18, Gulistan-e-Jauhar, Karachi.</p></div></div>
+            <div className="why-item"><span>01</span><div><h3>DHA Phase 7, Karachi</h3><p>Main Jami Commercial, Phase 7, DHA, Karachi.</p></div></div>
+            <div className="why-item"><span>02</span><div><h3>Gulistan-e-Jauhar, Karachi</h3><p>Supreme Corner, Johar Chowrangi, Block 18, Gulistan-e-Jauhar, Karachi.</p></div></div>
           </div>
         </div>
       </section>
