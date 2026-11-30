@@ -215,7 +215,7 @@ export default function Page() {
               {(index === 2 || index === 7 || index === 11) && (
                 <div className="inline-cta">
                   <div><strong>Need a case-specific document review?</strong><span>Tell us your city, nationality and marital status before relying on a generic checklist.</span></div>
-                  <a href={`tel:${site.primaryPhone}`}>Call {site.primaryPhoneDisplay}</a><small className="call-hours">{callHours}</small>
+                  <a href={`https://wa.me/${String(site.primaryPhone).replace(/\D/g, "").replace(/^0/, "92")}`}>Call {site.primaryPhoneDisplay}</a><small className="call-hours">{callHours}</small>
                 </div>
               )}
             </div>
@@ -233,7 +233,7 @@ export default function Page() {
       <section className="final-cta" id="contact">
         <div className="container final-inner">
           <div><div className="section-kicker light">Confidential Consultation</div><h2>Ready to Discuss Your Marriage?</h2><p>Tell us your city, nationality and basic circumstances so the relevant requirements can be checked before you proceed.</p></div>
-          <div className="hero-actions"><a className="button button-light" href={`tel:${site.primaryPhone}`}>Call {site.primaryPhoneDisplay} <PhoneIcon /></a><small className="call-hours">{callHours}</small><a className="button button-ghost-light" href={site.whatsapp}>WhatsApp us <span>↗</span></a></div>
+          <div className="hero-actions"><a className="button button-light" href={`https://wa.me/${String(site.primaryPhone).replace(/\D/g, "").replace(/^0/, "92")}`}>Call {site.primaryPhoneDisplay} <PhoneIcon /></a><small className="call-hours">{callHours}</small><a className="button button-ghost-light" href={site.whatsapp}>WhatsApp us <span>↗</span></a></div>
         </div>
       </section>
 
